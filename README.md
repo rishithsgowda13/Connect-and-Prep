@@ -106,8 +106,19 @@ flutter run \
 
 ---
 
+## Team / Contributors
+
+**Connect & Prep** was built collaboratively by:
+
+- **Rishith S Gowda** — [GitHub](https://github.com/rishithsgowda13)
+- **Riddhi Singh** — [GitHub](https://github.com/riddhisingh10)
+- **Srinivas P** — [GitHub](https://github.com/srinivas2s)
+- **Bharath Kumar A** — [GitHub](https://github.com/bharathkumar000)
+
+*This repository maintains the consolidated build of the platform.*
+
+---
+
 ## License
 
-Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Rishith S Gowda.
-
-Developed by **Rishith S Gowda** ([GitHub](https://github.com/rishithsgowda13)).
+Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Connect and Prep Contributors.
