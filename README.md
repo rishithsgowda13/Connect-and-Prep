@@ -2,7 +2,7 @@
 
 # Connect & Prep
 
-**AI-powered academic command center and campus portal uniting students, teachers, parents, and administrators.**
+Web and mobile academic portal for students, teachers, parents, and administrators. Built with Next.js, Supabase, Groq AI, and Flutter.
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
@@ -11,26 +11,18 @@
 
 </div>
 
----
+## Overview
 
-## Problem & Solution
-
-Engineering students and campus teams often deal with fragmented notes, scattered previous year question papers (PYQs), manual attendance tracking, and disconnected communication between students, faculty, and parents.
-
-**Connect & Prep** consolidates academic resources, AI-assisted exam preparation, real-time collaboration, and institutional workflows into a single web and mobile platform.
-
----
+Engineering students and campus teams often track notes, previous year question papers (PYQs), attendance, and announcements across separate tools. Connect & Prep brings these academic workflows, study tools, and role-based dashboards into a Next.js web app and a Flutter mobile client.
 
 ## Key Features
 
-- **AI Study & Exam Tools:** Groq-powered AI assistant (`Prepcare`), question paper generator, quiz builder, exam predictor, and study roadmap planner.
-- **Academic Portals:** Attendance tracking, timetable, CGPA calculator, assignment & homework hubs, digital library borrowing, report cards, and semester analytics.
-- **Collaboration & Campus Life:** Discussion forums, doubt-solving board, study zones & marathons, interactive whiteboard, clubs hub, project hub, and placement portal.
-- **Role-Based Dashboards:** Dedicated flows for Students, Teachers, Parents, and Admins backed by Supabase Auth + Row Level Security (RLS), with an offline/demo mock mode (`NEXT_PUBLIC_USE_MOCK_SUPABASE=true` and `src/services/mockBackend.js`) for local previews without a live database.
-- **Security & Privacy:** HMAC-SHA256 anonymous feedback route, server-side PDF/image metadata stripping (`pdf-lib` & `sharp`), and server-enforced Supabase session checks.
-- **Flutter Mobile Companion (`mobile_app/`):** Cross-platform mobile client connecting to Supabase and Groq AI via compile-time `--dart-define` environment variables.
-
----
+- **AI Study & Exam Tools:** Groq-powered assistant (`Prepcare`), question paper generator, quiz builder, exam predictor, and study roadmap planner.
+- **Academic Portals:** Attendance tracking, timetable, CGPA calculator, assignment and homework hubs, library borrowing, report cards, and semester analytics.
+- **Collaboration & Campus Life:** Discussion forums, doubt-solving board, study zones and marathons, interactive whiteboard, clubs hub, project hub, and placement portal.
+- **Role-Based Dashboards:** Separate views for Students, Teachers, Parents, and Admins backed by Supabase Auth and Row Level Security (RLS), plus an offline demo mode (`NEXT_PUBLIC_USE_MOCK_SUPABASE=true` and `src/services/mockBackend.js`) for local previews without a live database.
+- **Security & Privacy:** HMAC-SHA256 anonymous feedback API route, server-side PDF and image metadata stripping (`pdf-lib` and `sharp`), and server-enforced Supabase session checks.
+- **Flutter Mobile App (`mobile_app/`):** Mobile client connecting to Supabase and Groq AI using `--dart-define` compile-time variables.
 
 ## System Architecture
 
@@ -42,8 +34,6 @@ flowchart TD
   API -->|"AI & Payments"| Ext["Groq AI / Razorpay / Twilio"]
   Web -->|"Offline Demo Mode"| Mock["Mock Backend (src/services/mockBackend.js)"]
 ```
-
----
 
 ## Project Structure
 
@@ -63,8 +53,6 @@ Connect-and-Prep/
 ├── .env.example              # Environment variable template
 └── package.json
 ```
-
----
 
 ## Local Setup
 
@@ -104,8 +92,6 @@ flutter run \
   --dart-define=GROQ_API_KEY=your_groq_api_key
 ```
 
----
-
 ## Team / Contributors
 
 **Connect & Prep** was built collaboratively by:
@@ -117,8 +103,6 @@ flutter run \
 
 *This repository maintains the consolidated build of the platform.*
 
----
-
 ## License
 
-Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Connect and Prep Contributors.
+Licensed under the [MIT License](LICENSE), Copyright (c) 2026 Connect and Prep Contributors.
